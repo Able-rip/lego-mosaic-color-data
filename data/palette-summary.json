@@ -1,0 +1,34 @@
+{
+  "lego_3024": {
+    "count": 42,
+    "solid": 41,
+    "transparent": 0,
+    "metallic": 1,
+    "milky": 0,
+    "unique": 0
+  },
+  "lego_98138": {
+    "count": 54,
+    "solid": 40,
+    "transparent": 12,
+    "metallic": 2,
+    "milky": 0,
+    "unique": 0
+  },
+  "webrick_3024": {
+    "count": 60,
+    "solid": 40,
+    "transparent": 11,
+    "metallic": 3,
+    "milky": 1,
+    "unique": 5
+  },
+  "webrick_98138": {
+    "count": 56,
+    "solid": 38,
+    "transparent": 11,
+    "metallic": 3,
+    "milky": 1,
+    "unique": 3
+  }
+}

@@ -1,0 +1,12 @@
+# lego-mosaic-color-data
+
+Open-source LEGO 1×1 mosaic color palette, part reference, and size/cost data. Verified against LEGO Pick a Brick, Webrick, and BrickLink catalogs (April 2026).
+
+## Quick Start
+
+```javascript
+import colors from './data/colors.json' assert { type: 'json' };
+const legoPalette = colors.filter(c => c.available_in.lego_3024);
+```
+
+See [README.md](README.md) for full documentation.

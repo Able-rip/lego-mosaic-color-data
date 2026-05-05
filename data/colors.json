@@ -1,0 +1,1826 @@
+[
+  {
+    "color_id": "unique:555631",
+    "hex": "#555631",
+    "name": "Army Green",
+    "surface": "unique",
+    "bricklink_name": "Army Green",
+    "bricklink_color_id": null,
+    "lego_color_code": "041",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:000000",
+    "hex": "#000000",
+    "name": "Black",
+    "surface": "solid",
+    "bricklink_name": "Black",
+    "bricklink_color_id": 11,
+    "lego_color_code": "26",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:000001",
+    "hex": "#000001",
+    "name": "Black",
+    "surface": "solid",
+    "bricklink_name": "Black",
+    "bricklink_color_id": 11,
+    "lego_color_code": "26",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:1E5AA8",
+    "hex": "#1E5AA8",
+    "name": "Blue",
+    "surface": "solid",
+    "bricklink_name": "Blue",
+    "bricklink_color_id": 7,
+    "lego_color_code": "23",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:066DCC",
+    "hex": "#066DCC",
+    "name": "Blue",
+    "surface": "solid",
+    "bricklink_name": "Blue",
+    "bricklink_color_id": 7,
+    "lego_color_code": "23",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "metallic:B88746",
+    "hex": "#B88746",
+    "name": "Bright Gold",
+    "surface": "metallic",
+    "bricklink_name": "Bright Gold",
+    "bricklink_color_id": null,
+    "lego_color_code": "037",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:58AB41",
+    "hex": "#58AB41",
+    "name": "Bright Green",
+    "surface": "solid",
+    "bricklink_name": "Bright Green",
+    "bricklink_color_id": 36,
+    "lego_color_code": "37",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "unique:B88746",
+    "hex": "#B88746",
+    "name": "Bright Green",
+    "surface": "unique",
+    "bricklink_name": "Bright Green",
+    "bricklink_color_id": 36,
+    "lego_color_code": "37",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:9DC3F7",
+    "hex": "#9DC3F7",
+    "name": "Bright Light Blue",
+    "surface": "solid",
+    "bricklink_name": "Bright Light Blue",
+    "bricklink_color_id": 105,
+    "lego_color_code": "212",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": false,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:9ECDF7",
+    "hex": "#9ECDF7",
+    "name": "Bright Light Blue",
+    "surface": "solid",
+    "bricklink_name": "Bright Light Blue",
+    "bricklink_color_id": 105,
+    "lego_color_code": "212",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:FCAC00",
+    "hex": "#FCAC00",
+    "name": "Bright Light Orange",
+    "surface": "solid",
+    "bricklink_name": "Bright Light Orange",
+    "bricklink_color_id": 110,
+    "lego_color_code": "191",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:FDAD02",
+    "hex": "#FDAD02",
+    "name": "Bright Light Orange",
+    "surface": "solid",
+    "bricklink_name": "Bright Light Orange",
+    "bricklink_color_id": 110,
+    "lego_color_code": "191",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:FFEC6C",
+    "hex": "#FFEC6C",
+    "name": "Bright Light Yellow",
+    "surface": "solid",
+    "bricklink_name": "Bright Light Yellow",
+    "bricklink_color_id": 103,
+    "lego_color_code": "226",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:FFEF80",
+    "hex": "#FFEF80",
+    "name": "Bright Light Yellow",
+    "surface": "solid",
+    "bricklink_name": "Bright Light Yellow",
+    "bricklink_color_id": 112,
+    "lego_color_code": "226",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:FF9DE8",
+    "hex": "#FF9DE8",
+    "name": "Bright Pink",
+    "surface": "solid",
+    "bricklink_name": "Bright Pink",
+    "bricklink_color_id": 104,
+    "lego_color_code": "222",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:FF9ECD",
+    "hex": "#FF9ECD",
+    "name": "Bright Pink",
+    "surface": "solid",
+    "bricklink_name": "Bright Pink",
+    "bricklink_color_id": 104,
+    "lego_color_code": "222",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:FF5869",
+    "hex": "#FF5869",
+    "name": "Coral",
+    "surface": "solid",
+    "bricklink_name": "Coral",
+    "bricklink_color_id": 220,
+    "lego_color_code": "1017",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:03BFFE",
+    "hex": "#03BFFE",
+    "name": "Dark Azure",
+    "surface": "solid",
+    "bricklink_name": "Dark Azure",
+    "bricklink_color_id": 153,
+    "lego_color_code": "321",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:469BC3",
+    "hex": "#469BC3",
+    "name": "Dark Azure",
+    "surface": "solid",
+    "bricklink_name": "Dark Azure",
+    "bricklink_color_id": 153,
+    "lego_color_code": "321",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:001B55",
+    "hex": "#001B55",
+    "name": "Dark Blue",
+    "surface": "solid",
+    "bricklink_name": "Dark Blue",
+    "bricklink_color_id": 63,
+    "lego_color_code": "140",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:19325A",
+    "hex": "#19325A",
+    "name": "Dark Blue",
+    "surface": "solid",
+    "bricklink_name": "Dark Blue",
+    "bricklink_color_id": 63,
+    "lego_color_code": "140",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:646464",
+    "hex": "#646464",
+    "name": "Dark Bluish Gray",
+    "surface": "solid",
+    "bricklink_name": "Dark Bluish Gray",
+    "bricklink_color_id": 85,
+    "lego_color_code": "199",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:3E2602",
+    "hex": "#3E2602",
+    "name": "Dark Brown",
+    "surface": "solid",
+    "bricklink_name": "Dark Brown",
+    "bricklink_color_id": 120,
+    "lego_color_code": "308",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:372100",
+    "hex": "#372100",
+    "name": "Dark Brown",
+    "surface": "solid",
+    "bricklink_name": "Dark Brown",
+    "bricklink_color_id": 120,
+    "lego_color_code": "308",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:00451A",
+    "hex": "#00451A",
+    "name": "Dark Green",
+    "surface": "solid",
+    "bricklink_name": "Dark Green",
+    "bricklink_color_id": 80,
+    "lego_color_code": "141",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:034722",
+    "hex": "#034722",
+    "name": "Dark Green",
+    "surface": "solid",
+    "bricklink_name": "Dark Green",
+    "bricklink_color_id": 80,
+    "lego_color_code": "141",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:91501C",
+    "hex": "#91501C",
+    "name": "Dark Orange",
+    "surface": "solid",
+    "bricklink_name": "Dark Orange",
+    "bricklink_color_id": 68,
+    "lego_color_code": "38",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:BE4D01",
+    "hex": "#BE4D01",
+    "name": "Dark Orange",
+    "surface": "solid",
+    "bricklink_name": "Dark Orange",
+    "bricklink_color_id": 68,
+    "lego_color_code": "38",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:C8509B",
+    "hex": "#C8509B",
+    "name": "Dark Pink",
+    "surface": "solid",
+    "bricklink_name": "Dark Pink",
+    "bricklink_color_id": 47,
+    "lego_color_code": "221",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:D4359C",
+    "hex": "#D4359C",
+    "name": "Dark Pink",
+    "surface": "solid",
+    "bricklink_name": "Dark Pink",
+    "bricklink_color_id": 47,
+    "lego_color_code": "221",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:3F168E",
+    "hex": "#3F168E",
+    "name": "Dark Purple",
+    "surface": "solid",
+    "bricklink_name": "Dark Purple",
+    "bricklink_color_id": 89,
+    "lego_color_code": "268",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:441A91",
+    "hex": "#441A91",
+    "name": "Dark Purple",
+    "surface": "solid",
+    "bricklink_name": "Dark Purple",
+    "bricklink_color_id": 89,
+    "lego_color_code": "268",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:720012",
+    "hex": "#720012",
+    "name": "Dark Red",
+    "surface": "solid",
+    "bricklink_name": "Dark Red",
+    "bricklink_color_id": 59,
+    "lego_color_code": "154",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:740013",
+    "hex": "#740013",
+    "name": "Dark Red",
+    "surface": "solid",
+    "bricklink_name": "Dark Red",
+    "bricklink_color_id": 59,
+    "lego_color_code": "154",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:897D62",
+    "hex": "#897D62",
+    "name": "Dark Tan",
+    "surface": "solid",
+    "bricklink_name": "Dark Tan",
+    "bricklink_color_id": 69,
+    "lego_color_code": "138",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:C4AC4C",
+    "hex": "#C4AC4C",
+    "name": "Dark Tan",
+    "surface": "solid",
+    "bricklink_name": "Dark Tan",
+    "bricklink_color_id": 69,
+    "lego_color_code": "138",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:009894",
+    "hex": "#009894",
+    "name": "Dark Turquoise",
+    "surface": "solid",
+    "bricklink_name": "Dark Turquoise",
+    "bricklink_color_id": 39,
+    "lego_color_code": "107",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "metallic:8C8C8C",
+    "hex": "#8C8C8C",
+    "name": "Flat Silver",
+    "surface": "metallic",
+    "bricklink_name": "Flat Silver",
+    "bricklink_color_id": 95,
+    "lego_color_code": "315",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "metallic:A4A3A1",
+    "hex": "#A4A3A1",
+    "name": "Flat Silver",
+    "surface": "metallic",
+    "bricklink_name": "Flat Silver",
+    "bricklink_color_id": 95,
+    "lego_color_code": "315",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:00852B",
+    "hex": "#00852B",
+    "name": "Green",
+    "surface": "solid",
+    "bricklink_name": "Green",
+    "bricklink_color_id": 6,
+    "lego_color_code": "28",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:007929",
+    "hex": "#007929",
+    "name": "Green",
+    "surface": "solid",
+    "bricklink_name": "Green",
+    "bricklink_color_id": 6,
+    "lego_color_code": "28",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "unique:DECDE7",
+    "hex": "#DECDE7",
+    "name": "Languid Lavender",
+    "surface": "unique",
+    "bricklink_name": "Languid Lavender",
+    "bricklink_color_id": null,
+    "lego_color_code": "064",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:CCA5DE",
+    "hex": "#CCA5DE",
+    "name": "Lavender",
+    "surface": "solid",
+    "bricklink_name": "Lavender",
+    "bricklink_color_id": 154,
+    "lego_color_code": "325",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:CDA4DE",
+    "hex": "#CDA4DE",
+    "name": "Lavender",
+    "surface": "solid",
+    "bricklink_name": "Lavender",
+    "bricklink_color_id": 154,
+    "lego_color_code": "325",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:D1EED8",
+    "hex": "#D1EED8",
+    "name": "Light Aqua",
+    "surface": "solid",
+    "bricklink_name": "Light Aqua",
+    "bricklink_color_id": 152,
+    "lego_color_code": "323",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:D3F2EA",
+    "hex": "#D3F2EA",
+    "name": "Light Aqua",
+    "surface": "solid",
+    "bricklink_name": "Light Aqua",
+    "bricklink_color_id": 152,
+    "lego_color_code": "323",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:969696",
+    "hex": "#969696",
+    "name": "Light Bluish Gray",
+    "surface": "solid",
+    "bricklink_name": "Light Bluish Gray",
+    "bricklink_color_id": 86,
+    "lego_color_code": "194",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:F6D7B3",
+    "hex": "#F6D7B3",
+    "name": "Light Flesh",
+    "surface": "solid",
+    "bricklink_name": "Light Flesh",
+    "bricklink_color_id": 90,
+    "lego_color_code": "283",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:E1BEA1",
+    "hex": "#E1BEA1",
+    "name": "Light Nougat",
+    "surface": "solid",
+    "bricklink_name": "Light Nougat",
+    "bricklink_color_id": 90,
+    "lego_color_code": "283",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:ECD898",
+    "hex": "#ECD898",
+    "name": "Light Yellow",
+    "surface": "solid",
+    "bricklink_name": "Light Yellow",
+    "bricklink_color_id": 33,
+    "lego_color_code": "3",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:A5CA18",
+    "hex": "#A5CA18",
+    "name": "Lime",
+    "surface": "solid",
+    "bricklink_name": "Lime",
+    "bricklink_color_id": 34,
+    "lego_color_code": "119",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:901F76",
+    "hex": "#901F76",
+    "name": "Magenta",
+    "surface": "solid",
+    "bricklink_name": "Magenta",
+    "bricklink_color_id": 71,
+    "lego_color_code": "124",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:A62075",
+    "hex": "#A62075",
+    "name": "Magenta",
+    "surface": "solid",
+    "bricklink_name": "Magenta",
+    "bricklink_color_id": 71,
+    "lego_color_code": "124",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:68C3E2",
+    "hex": "#68C3E2",
+    "name": "Medium Azure",
+    "surface": "solid",
+    "bricklink_name": "Medium Azure",
+    "bricklink_color_id": 156,
+    "lego_color_code": "322",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:3BA4DB",
+    "hex": "#3BA4DB",
+    "name": "Medium Blue",
+    "surface": "solid",
+    "bricklink_name": "Medium Blue",
+    "bricklink_color_id": 42,
+    "lego_color_code": "102",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:7396C8",
+    "hex": "#7396C8",
+    "name": "Medium Blue",
+    "surface": "solid",
+    "bricklink_name": "Medium Blue",
+    "bricklink_color_id": 42,
+    "lego_color_code": "102",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": false,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:A0744D",
+    "hex": "#A0744D",
+    "name": "Medium Dark Flesh",
+    "surface": "solid",
+    "bricklink_name": "Medium Dark Flesh",
+    "bricklink_color_id": 150,
+    "lego_color_code": "312",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:A06EB9",
+    "hex": "#A06EB9",
+    "name": "Medium Lavender",
+    "surface": "solid",
+    "bricklink_name": "Medium Lavender",
+    "bricklink_color_id": 157,
+    "lego_color_code": "324",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:A26EB9",
+    "hex": "#A26EB9",
+    "name": "Medium Lavender",
+    "surface": "solid",
+    "bricklink_name": "Medium Lavender",
+    "bricklink_color_id": 157,
+    "lego_color_code": "324",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:AA7D55",
+    "hex": "#AA7D55",
+    "name": "Medium Nougat",
+    "surface": "solid",
+    "bricklink_name": "Medium Nougat",
+    "bricklink_color_id": 150,
+    "lego_color_code": "312",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "milky:F6F6F2",
+    "hex": "#F6F6F2",
+    "name": "Milky White",
+    "surface": "milky",
+    "bricklink_name": "Milky White",
+    "bricklink_color_id": null,
+    "lego_color_code": "091",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:BB805A",
+    "hex": "#BB805A",
+    "name": "Nougat",
+    "surface": "solid",
+    "bricklink_name": "Nougat",
+    "bricklink_color_id": 28,
+    "lego_color_code": "18",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:DD8C59",
+    "hex": "#DD8C59",
+    "name": "Nougat",
+    "surface": "solid",
+    "bricklink_name": "Nougat",
+    "bricklink_color_id": 28,
+    "lego_color_code": "18",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:77774E",
+    "hex": "#77774E",
+    "name": "Olive Green",
+    "surface": "solid",
+    "bricklink_name": "Olive Green",
+    "bricklink_color_id": 155,
+    "lego_color_code": "330",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:77784E",
+    "hex": "#77784E",
+    "name": "Olive Green",
+    "surface": "solid",
+    "bricklink_name": "Olive Green",
+    "bricklink_color_id": 155,
+    "lego_color_code": "330",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:D67923",
+    "hex": "#D67923",
+    "name": "Orange",
+    "surface": "solid",
+    "bricklink_name": "Orange",
+    "bricklink_color_id": 4,
+    "lego_color_code": "106",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:FF9010",
+    "hex": "#FF9010",
+    "name": "Orange",
+    "surface": "solid",
+    "bricklink_name": "Orange",
+    "bricklink_color_id": 4,
+    "lego_color_code": "106",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "unique:F2C6CF",
+    "hex": "#F2C6CF",
+    "name": "Orchid Pink",
+    "surface": "unique",
+    "bricklink_name": "Orchid Pink",
+    "bricklink_color_id": null,
+    "lego_color_code": "017",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "metallic:B9953B",
+    "hex": "#B9953B",
+    "name": "Pearl Gold",
+    "surface": "metallic",
+    "bricklink_name": "Pearl Gold",
+    "bricklink_color_id": 115,
+    "lego_color_code": "297",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "metallic:BDA56D",
+    "hex": "#BDA56D",
+    "name": "Pearl Gold",
+    "surface": "metallic",
+    "bricklink_name": "Pearl Gold",
+    "bricklink_color_id": 115,
+    "lego_color_code": "297",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:B40000",
+    "hex": "#B40000",
+    "name": "Red",
+    "surface": "solid",
+    "bricklink_name": "Red",
+    "bricklink_color_id": 5,
+    "lego_color_code": "21",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:D60B0E",
+    "hex": "#D60B0E",
+    "name": "Red",
+    "surface": "solid",
+    "bricklink_name": "Red",
+    "bricklink_color_id": 5,
+    "lego_color_code": "21",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:5E3108",
+    "hex": "#5E3108",
+    "name": "Reddish Brown",
+    "surface": "solid",
+    "bricklink_name": "Reddish Brown",
+    "bricklink_color_id": 88,
+    "lego_color_code": "192",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:5F3109",
+    "hex": "#5F3109",
+    "name": "Reddish Brown",
+    "surface": "solid",
+    "bricklink_name": "Reddish Brown",
+    "bricklink_color_id": 88,
+    "lego_color_code": "192",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:CA4C0B",
+    "hex": "#CA4C0B",
+    "name": "Reddish Orange",
+    "surface": "solid",
+    "bricklink_name": "Reddish Orange",
+    "bricklink_color_id": null,
+    "lego_color_code": "402",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": false,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:70819A",
+    "hex": "#70819A",
+    "name": "Sand Blue",
+    "surface": "solid",
+    "bricklink_name": "Sand Blue",
+    "bricklink_color_id": 55,
+    "lego_color_code": "135",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:71819A",
+    "hex": "#71819A",
+    "name": "Sand Blue",
+    "surface": "solid",
+    "bricklink_name": "Sand Blue",
+    "bricklink_color_id": 55,
+    "lego_color_code": "135",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:708E7C",
+    "hex": "#708E7C",
+    "name": "Sand Green",
+    "surface": "solid",
+    "bricklink_name": "Sand Green",
+    "bricklink_color_id": 48,
+    "lego_color_code": "151",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": false,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:718E7C",
+    "hex": "#718E7C",
+    "name": "Sand Green",
+    "surface": "solid",
+    "bricklink_name": "Sand Green",
+    "bricklink_color_id": 48,
+    "lego_color_code": "151",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:CCB98D",
+    "hex": "#CCB98D",
+    "name": "Tan",
+    "surface": "solid",
+    "bricklink_name": "Tan",
+    "bricklink_color_id": 2,
+    "lego_color_code": "5",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:E2D18C",
+    "hex": "#E2D18C",
+    "name": "Tan",
+    "surface": "solid",
+    "bricklink_name": "Tan",
+    "bricklink_color_id": 2,
+    "lego_color_code": "5",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "transparent:AFD246",
+    "hex": "#AFD246",
+    "name": "Trans-Bright Green",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Bright Green",
+    "bricklink_color_id": 108,
+    "lego_color_code": "311",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "transparent:B9B2A8",
+    "hex": "#B9B2A8",
+    "name": "Trans-Brown",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Brown",
+    "bricklink_color_id": 13,
+    "lego_color_code": "111",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "transparent:BBB29E",
+    "hex": "#BBB29E",
+    "name": "Trans-Brown",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Brown",
+    "bricklink_color_id": 13,
+    "lego_color_code": "111",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "transparent:EEEEEE",
+    "hex": "#EEEEEE",
+    "name": "Trans-Clear",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Clear",
+    "bricklink_color_id": 12,
+    "lego_color_code": "40",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "transparent:F0F0EE",
+    "hex": "#F0F0EE",
+    "name": "Trans-Clear",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Clear",
+    "bricklink_color_id": 12,
+    "lego_color_code": "40",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "transparent:69B5E2",
+    "hex": "#69B5E2",
+    "name": "Trans-Dark Blue",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Dark Blue",
+    "bricklink_color_id": 14,
+    "lego_color_code": "43",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "transparent:77B7CC",
+    "hex": "#77B7CC",
+    "name": "Trans-Dark Blue",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Dark Blue",
+    "bricklink_color_id": 14,
+    "lego_color_code": "43",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "transparent:F4AAD7",
+    "hex": "#F4AAD7",
+    "name": "Trans-Dark Pink",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Dark Pink",
+    "bricklink_color_id": 50,
+    "lego_color_code": "113",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "transparent:FD8ECF",
+    "hex": "#FD8ECF",
+    "name": "Trans-Dark Pink",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Dark Pink",
+    "bricklink_color_id": 50,
+    "lego_color_code": "113",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "transparent:7ED45A",
+    "hex": "#7ED45A",
+    "name": "Trans-Green",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Green",
+    "bricklink_color_id": 20,
+    "lego_color_code": "48",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "transparent:76B464",
+    "hex": "#76B464",
+    "name": "Trans-Green",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Green",
+    "bricklink_color_id": 20,
+    "lego_color_code": "48",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "transparent:7AE1DE",
+    "hex": "#7AE1DE",
+    "name": "Trans-Light Blue",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Light Blue",
+    "bricklink_color_id": 15,
+    "lego_color_code": "42",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "transparent:ADDDED",
+    "hex": "#ADDDED",
+    "name": "Trans-Light Blue",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Light Blue",
+    "bricklink_color_id": 15,
+    "lego_color_code": "42",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "transparent:F8F284",
+    "hex": "#F8F284",
+    "name": "Trans-Neon Green",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Neon Green",
+    "bricklink_color_id": 16,
+    "lego_color_code": "49",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "transparent:E18D0A",
+    "hex": "#E18D0A",
+    "name": "Trans-Orange",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Orange",
+    "bricklink_color_id": 98,
+    "lego_color_code": "182",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "transparent:FFDCA7",
+    "hex": "#FFDCA7",
+    "name": "Trans-Orange",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Orange",
+    "bricklink_color_id": 98,
+    "lego_color_code": "182",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "transparent:9C95C7",
+    "hex": "#9C95C7",
+    "name": "Trans-Purple",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Purple",
+    "bricklink_color_id": 51,
+    "lego_color_code": "126",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "transparent:CC9EC5",
+    "hex": "#CC9EC5",
+    "name": "Trans-Purple",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Purple",
+    "bricklink_color_id": 51,
+    "lego_color_code": "126",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "transparent:555631",
+    "hex": "#555631",
+    "name": "Trans-Red",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Red",
+    "bricklink_color_id": 17,
+    "lego_color_code": "41",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "transparent:B82700",
+    "hex": "#B82700",
+    "name": "Trans-Red",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Red",
+    "bricklink_color_id": 17,
+    "lego_color_code": "41",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "transparent:FAF15D",
+    "hex": "#FAF15D",
+    "name": "Trans-Yellow",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Yellow",
+    "bricklink_color_id": 19,
+    "lego_color_code": "44",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "transparent:FEF098",
+    "hex": "#FEF098",
+    "name": "Trans-Yellow",
+    "surface": "transparent",
+    "bricklink_name": "Trans-Yellow",
+    "bricklink_color_id": 19,
+    "lego_color_code": "44",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "transparent:828A8D",
+    "hex": "#828A8D",
+    "name": "Transparent Black",
+    "surface": "transparent",
+    "bricklink_name": "Transparent Black",
+    "bricklink_color_id": null,
+    "lego_color_code": "375",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:F06D78",
+    "hex": "#F06D78",
+    "name": "Vibrant Coral",
+    "surface": "solid",
+    "bricklink_name": "Vibrant Coral",
+    "bricklink_color_id": null,
+    "lego_color_code": "353",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:FFFF00",
+    "hex": "#FFFF00",
+    "name": "Vibrant Yellow",
+    "surface": "solid",
+    "bricklink_name": "Vibrant Yellow",
+    "bricklink_color_id": null,
+    "lego_color_code": "368",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "unique:EFDBB2",
+    "hex": "#EFDBB2",
+    "name": "Wheat",
+    "surface": "unique",
+    "bricklink_name": "Wheat",
+    "bricklink_color_id": null,
+    "lego_color_code": "027",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:F4F4F4",
+    "hex": "#F4F4F4",
+    "name": "White",
+    "surface": "solid",
+    "bricklink_name": "White",
+    "bricklink_color_id": 1,
+    "lego_color_code": "1",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:FFFFFF",
+    "hex": "#FFFFFF",
+    "name": "White",
+    "surface": "solid",
+    "bricklink_name": "White",
+    "bricklink_color_id": 1,
+    "lego_color_code": "1",
+    "tier": 2,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:F5F3D7",
+    "hex": "#F5F3D7",
+    "name": "White Glow",
+    "surface": "solid",
+    "bricklink_name": "White Glow",
+    "bricklink_color_id": null,
+    "lego_color_code": "329",
+    "tier": 3,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:FAC80A",
+    "hex": "#FAC80A",
+    "name": "Yellow",
+    "surface": "solid",
+    "bricklink_name": "Yellow",
+    "bricklink_color_id": 3,
+    "lego_color_code": "24",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  },
+  {
+    "color_id": "solid:FBDB0A",
+    "hex": "#FBDB0A",
+    "name": "Yellow",
+    "surface": "solid",
+    "bricklink_name": "Yellow",
+    "bricklink_color_id": 3,
+    "lego_color_code": "24",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:E1F999",
+    "hex": "#E1F999",
+    "name": "Yellowish Green",
+    "surface": "solid",
+    "bricklink_name": "Yellowish Green",
+    "bricklink_color_id": 158,
+    "lego_color_code": "326",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": false,
+      "lego_98138": false,
+      "webrick_3024": true,
+      "webrick_98138": true
+    }
+  },
+  {
+    "color_id": "solid:E2F99A",
+    "hex": "#E2F99A",
+    "name": "Yellowish Green",
+    "surface": "solid",
+    "bricklink_name": "Yellowish Green",
+    "bricklink_color_id": 158,
+    "lego_color_code": "326",
+    "tier": 1,
+    "available_in": {
+      "lego_3024": true,
+      "lego_98138": true,
+      "webrick_3024": false,
+      "webrick_98138": false
+    }
+  }
+]

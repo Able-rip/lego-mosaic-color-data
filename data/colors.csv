@@ -1,0 +1,115 @@
+color_id,hex,name,surface,bricklink_name,bricklink_color_id,lego_color_code,tier,lego_3024,lego_98138,webrick_3024,webrick_98138
+unique:555631,#555631,"Army Green",unique,"Army Green",,041,3,false,false,true,true
+solid:000000,#000000,"Black",solid,"Black",11,26,1,false,false,true,true
+solid:000001,#000001,"Black",solid,"Black",11,26,1,true,true,false,false
+solid:1E5AA8,#1E5AA8,"Blue",solid,"Blue",7,23,1,true,true,false,false
+solid:066DCC,#066DCC,"Blue",solid,"Blue",7,23,1,false,false,true,true
+metallic:B88746,#B88746,"Bright Gold",metallic,"Bright Gold",,037,3,false,false,true,true
+solid:58AB41,#58AB41,"Bright Green",solid,"Bright Green",36,37,3,true,true,false,false
+unique:B88746,#B88746,"Bright Green",unique,"Bright Green",36,37,3,false,false,true,true
+solid:9DC3F7,#9DC3F7,"Bright Light Blue",solid,"Bright Light Blue",105,212,1,true,false,false,false
+solid:9ECDF7,#9ECDF7,"Bright Light Blue",solid,"Bright Light Blue",105,212,1,false,false,true,true
+solid:FCAC00,#FCAC00,"Bright Light Orange",solid,"Bright Light Orange",110,191,2,true,true,false,false
+solid:FDAD02,#FDAD02,"Bright Light Orange",solid,"Bright Light Orange",110,191,2,false,false,true,true
+solid:FFEC6C,#FFEC6C,"Bright Light Yellow",solid,"Bright Light Yellow",103,226,1,true,true,false,false
+solid:FFEF80,#FFEF80,"Bright Light Yellow",solid,"Bright Light Yellow",112,226,3,false,false,true,true
+solid:FF9DE8,#FF9DE8,"Bright Pink",solid,"Bright Pink",104,222,2,false,false,true,true
+solid:FF9ECD,#FF9ECD,"Bright Pink",solid,"Bright Pink",104,222,2,false,true,false,false
+solid:FF5869,#FF5869,"Coral",solid,"Coral",220,1017,1,false,false,true,true
+solid:03BFFE,#03BFFE,"Dark Azure",solid,"Dark Azure",153,321,3,false,false,true,true
+solid:469BC3,#469BC3,"Dark Azure",solid,"Dark Azure",153,321,3,true,true,false,false
+solid:001B55,#001B55,"Dark Blue",solid,"Dark Blue",63,140,1,false,false,true,true
+solid:19325A,#19325A,"Dark Blue",solid,"Dark Blue",63,140,1,true,true,false,false
+solid:646464,#646464,"Dark Bluish Gray",solid,"Dark Bluish Gray",85,199,2,true,true,true,true
+solid:3E2602,#3E2602,"Dark Brown",solid,"Dark Brown",120,308,3,false,false,true,true
+solid:372100,#372100,"Dark Brown",solid,"Dark Brown",120,308,3,true,true,false,false
+solid:00451A,#00451A,"Dark Green",solid,"Dark Green",80,141,1,true,true,false,false
+solid:034722,#034722,"Dark Green",solid,"Dark Green",80,141,1,false,false,true,true
+solid:91501C,#91501C,"Dark Orange",solid,"Dark Orange",68,38,2,true,true,false,false
+solid:BE4D01,#BE4D01,"Dark Orange",solid,"Dark Orange",68,38,2,false,false,true,true
+solid:C8509B,#C8509B,"Dark Pink",solid,"Dark Pink",47,221,1,true,true,false,false
+solid:D4359C,#D4359C,"Dark Pink",solid,"Dark Pink",47,221,1,false,false,true,true
+solid:3F168E,#3F168E,"Dark Purple",solid,"Dark Purple",89,268,2,false,false,true,true
+solid:441A91,#441A91,"Dark Purple",solid,"Dark Purple",89,268,2,true,true,false,false
+solid:720012,#720012,"Dark Red",solid,"Dark Red",59,154,2,true,true,false,false
+solid:740013,#740013,"Dark Red",solid,"Dark Red",59,154,2,false,false,true,true
+solid:897D62,#897D62,"Dark Tan",solid,"Dark Tan",69,138,2,true,true,false,false
+solid:C4AC4C,#C4AC4C,"Dark Tan",solid,"Dark Tan",69,138,2,false,false,true,true
+solid:009894,#009894,"Dark Turquoise",solid,"Dark Turquoise",39,107,3,true,true,false,false
+metallic:8C8C8C,#8C8C8C,"Flat Silver",metallic,"Flat Silver",95,315,3,false,true,false,false
+metallic:A4A3A1,#A4A3A1,"Flat Silver",metallic,"Flat Silver",95,315,3,false,false,true,true
+solid:00852B,#00852B,"Green",solid,"Green",6,28,3,true,true,false,false
+solid:007929,#007929,"Green",solid,"Green",6,28,3,false,false,true,true
+unique:DECDE7,#DECDE7,"Languid Lavender",unique,"Languid Lavender",,064,3,false,false,true,false
+solid:CCA5DE,#CCA5DE,"Lavender",solid,"Lavender",154,325,2,false,false,true,true
+solid:CDA4DE,#CDA4DE,"Lavender",solid,"Lavender",154,325,2,true,true,false,false
+solid:D1EED8,#D1EED8,"Light Aqua",solid,"Light Aqua",152,323,1,false,false,true,true
+solid:D3F2EA,#D3F2EA,"Light Aqua",solid,"Light Aqua",152,323,1,true,true,false,false
+solid:969696,#969696,"Light Bluish Gray",solid,"Light Bluish Gray",86,194,1,true,true,true,true
+solid:F6D7B3,#F6D7B3,"Light Flesh",solid,"Light Flesh",90,283,2,false,false,true,true
+solid:E1BEA1,#E1BEA1,"Light Nougat",solid,"Light Nougat",90,283,2,true,true,false,false
+solid:ECD898,#ECD898,"Light Yellow",solid,"Light Yellow",33,3,3,false,false,true,false
+solid:A5CA18,#A5CA18,"Lime",solid,"Lime",34,119,2,true,true,true,true
+solid:901F76,#901F76,"Magenta",solid,"Magenta",71,124,1,true,true,false,false
+solid:A62075,#A62075,"Magenta",solid,"Magenta",71,124,1,false,false,true,true
+solid:68C3E2,#68C3E2,"Medium Azure",solid,"Medium Azure",156,322,3,true,true,true,true
+solid:3BA4DB,#3BA4DB,"Medium Blue",solid,"Medium Blue",42,102,3,false,false,true,true
+solid:7396C8,#7396C8,"Medium Blue",solid,"Medium Blue",42,102,3,true,false,false,false
+solid:A0744D,#A0744D,"Medium Dark Flesh",solid,"Medium Dark Flesh",150,312,1,false,false,true,true
+solid:A06EB9,#A06EB9,"Medium Lavender",solid,"Medium Lavender",157,324,1,true,true,false,false
+solid:A26EB9,#A26EB9,"Medium Lavender",solid,"Medium Lavender",157,324,1,false,false,true,true
+solid:AA7D55,#AA7D55,"Medium Nougat",solid,"Medium Nougat",150,312,1,true,true,false,false
+milky:F6F6F2,#F6F6F2,"Milky White",milky,"Milky White",,091,3,false,false,true,true
+solid:BB805A,#BB805A,"Nougat",solid,"Nougat",28,18,3,true,true,false,false
+solid:DD8C59,#DD8C59,"Nougat",solid,"Nougat",28,18,3,false,false,true,false
+solid:77774E,#77774E,"Olive Green",solid,"Olive Green",155,330,3,true,true,false,false
+solid:77784E,#77784E,"Olive Green",solid,"Olive Green",155,330,3,false,false,true,true
+solid:D67923,#D67923,"Orange",solid,"Orange",4,106,1,true,true,false,false
+solid:FF9010,#FF9010,"Orange",solid,"Orange",4,106,1,false,false,true,true
+unique:F2C6CF,#F2C6CF,"Orchid Pink",unique,"Orchid Pink",,017,3,false,false,true,true
+metallic:B9953B,#B9953B,"Pearl Gold",metallic,"Pearl Gold",115,297,3,true,true,false,false
+metallic:BDA56D,#BDA56D,"Pearl Gold",metallic,"Pearl Gold",115,297,3,false,false,true,true
+solid:B40000,#B40000,"Red",solid,"Red",5,21,1,true,true,false,false
+solid:D60B0E,#D60B0E,"Red",solid,"Red",5,21,1,false,false,true,true
+solid:5E3108,#5E3108,"Reddish Brown",solid,"Reddish Brown",88,192,1,false,false,true,true
+solid:5F3109,#5F3109,"Reddish Brown",solid,"Reddish Brown",88,192,1,true,true,false,false
+solid:CA4C0B,#CA4C0B,"Reddish Orange",solid,"Reddish Orange",,402,3,true,false,false,false
+solid:70819A,#70819A,"Sand Blue",solid,"Sand Blue",55,135,3,true,true,false,false
+solid:71819A,#71819A,"Sand Blue",solid,"Sand Blue",55,135,3,false,false,true,true
+solid:708E7C,#708E7C,"Sand Green",solid,"Sand Green",48,151,3,true,false,false,false
+solid:718E7C,#718E7C,"Sand Green",solid,"Sand Green",48,151,3,false,false,true,true
+solid:CCB98D,#CCB98D,"Tan",solid,"Tan",2,5,1,true,true,false,false
+solid:E2D18C,#E2D18C,"Tan",solid,"Tan",2,5,1,false,false,true,true
+transparent:AFD246,#AFD246,"Trans-Bright Green",transparent,"Trans-Bright Green",108,311,3,false,true,false,false
+transparent:B9B2A8,#B9B2A8,"Trans-Brown",transparent,"Trans-Brown",13,111,3,false,false,true,true
+transparent:BBB29E,#BBB29E,"Trans-Brown",transparent,"Trans-Brown",13,111,3,false,true,false,false
+transparent:EEEEEE,#EEEEEE,"Trans-Clear",transparent,"Trans-Clear",12,40,3,false,true,false,false
+transparent:F0F0EE,#F0F0EE,"Trans-Clear",transparent,"Trans-Clear",12,40,3,false,false,true,true
+transparent:69B5E2,#69B5E2,"Trans-Dark Blue",transparent,"Trans-Dark Blue",14,43,3,false,false,true,true
+transparent:77B7CC,#77B7CC,"Trans-Dark Blue",transparent,"Trans-Dark Blue",14,43,3,false,true,false,false
+transparent:F4AAD7,#F4AAD7,"Trans-Dark Pink",transparent,"Trans-Dark Pink",50,113,3,false,false,true,true
+transparent:FD8ECF,#FD8ECF,"Trans-Dark Pink",transparent,"Trans-Dark Pink",50,113,3,false,true,false,false
+transparent:7ED45A,#7ED45A,"Trans-Green",transparent,"Trans-Green",20,48,3,false,false,true,true
+transparent:76B464,#76B464,"Trans-Green",transparent,"Trans-Green",20,48,3,false,true,false,false
+transparent:7AE1DE,#7AE1DE,"Trans-Light Blue",transparent,"Trans-Light Blue",15,42,3,false,false,true,true
+transparent:ADDDED,#ADDDED,"Trans-Light Blue",transparent,"Trans-Light Blue",15,42,3,false,true,false,false
+transparent:F8F284,#F8F284,"Trans-Neon Green",transparent,"Trans-Neon Green",16,49,3,false,false,true,true
+transparent:E18D0A,#E18D0A,"Trans-Orange",transparent,"Trans-Orange",98,182,3,false,true,false,false
+transparent:FFDCA7,#FFDCA7,"Trans-Orange",transparent,"Trans-Orange",98,182,3,false,false,true,true
+transparent:9C95C7,#9C95C7,"Trans-Purple",transparent,"Trans-Purple",51,126,3,false,true,false,false
+transparent:CC9EC5,#CC9EC5,"Trans-Purple",transparent,"Trans-Purple",51,126,3,false,false,true,true
+transparent:555631,#555631,"Trans-Red",transparent,"Trans-Red",17,41,3,false,false,true,true
+transparent:B82700,#B82700,"Trans-Red",transparent,"Trans-Red",17,41,3,false,true,false,false
+transparent:FAF15D,#FAF15D,"Trans-Yellow",transparent,"Trans-Yellow",19,44,3,false,true,false,false
+transparent:FEF098,#FEF098,"Trans-Yellow",transparent,"Trans-Yellow",19,44,3,false,false,true,true
+transparent:828A8D,#828A8D,"Transparent Black",transparent,"Transparent Black",,375,3,false,true,false,false
+solid:F06D78,#F06D78,"Vibrant Coral",solid,"Vibrant Coral",,353,3,true,true,false,false
+solid:FFFF00,#FFFF00,"Vibrant Yellow",solid,"Vibrant Yellow",,368,3,false,true,false,false
+unique:EFDBB2,#EFDBB2,"Wheat",unique,"Wheat",,027,3,false,false,true,false
+solid:F4F4F4,#F4F4F4,"White",solid,"White",1,1,2,true,true,false,false
+solid:FFFFFF,#FFFFFF,"White",solid,"White",1,1,2,false,false,true,true
+solid:F5F3D7,#F5F3D7,"White Glow",solid,"White Glow",,329,3,false,true,false,false
+solid:FAC80A,#FAC80A,"Yellow",solid,"Yellow",3,24,1,true,true,false,false
+solid:FBDB0A,#FBDB0A,"Yellow",solid,"Yellow",3,24,1,false,false,true,true
+solid:E1F999,#E1F999,"Yellowish Green",solid,"Yellowish Green",158,326,1,false,false,true,true
+solid:E2F99A,#E2F99A,"Yellowish Green",solid,"Yellowish Green",158,326,1,true,true,false,false

@@ -1,0 +1,34 @@
+{
+  "parts": [
+    {
+      "part_id": "3024",
+      "name": "Plate 1 x 1",
+      "shape": "square",
+      "stud_size": "1×1",
+      "texture": "Flat top with stud grip. Produces crisp pixel-style edges.",
+      "best_for": "Portraits, photos with fine detail, text-heavy designs",
+      "notes": "The standard choice for most mosaic projects. Stud texture adds subtle 3D depth."
+    },
+    {
+      "part_id": "98138",
+      "name": "Tile Round 1 x 1",
+      "shape": "round",
+      "stud_size": "1×1",
+      "texture": "Smooth dome surface. Creates a pointillist, soft-focus effect.",
+      "best_for": "Pop-art, abstract designs, landscapes, artistic styles",
+      "notes": "Smooth surface eliminates stud shadows. Better color accuracy under overhead lighting."
+    }
+  ],
+  "structure": {
+    "baseplate": {
+      "part_id": "65803",
+      "name": "Technic Plate 16×16",
+      "note": "Pro standard for large mosaics. Connects via Technic pins."
+    },
+    "connector": {
+      "part_id": "2780",
+      "name": "Technic Pin with Friction",
+      "note": "Links baseplates together. Budget ~$0.02/pin."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "size": "48×48",
+    "pieces": 2304,
+    "baseplates": 9,
+    "lego_cost_usd": "~$138",
+    "webrick_cost_usd": "~$69",
+    "difficulty": "Beginner",
+    "build_time": "3-5 hours"
+  },
+  {
+    "size": "48×64",
+    "pieces": 3072,
+    "baseplates": 12,
+    "lego_cost_usd": "~$184",
+    "webrick_cost_usd": "~$92",
+    "difficulty": "Intermediate",
+    "build_time": "4-7 hours"
+  },
+  {
+    "size": "64×48",
+    "pieces": 3072,
+    "baseplates": 12,
+    "lego_cost_usd": "~$184",
+    "webrick_cost_usd": "~$92",
+    "difficulty": "Intermediate",
+    "build_time": "4-7 hours"
+  },
+  {
+    "size": "64×64",
+    "pieces": 4096,
+    "baseplates": 16,
+    "lego_cost_usd": "~$246",
+    "webrick_cost_usd": "~$123",
+    "difficulty": "Intermediate",
+    "build_time": "6-10 hours"
+  },
+  {
+    "size": "96×64",
+    "pieces": 6144,
+    "baseplates": 24,
+    "lego_cost_usd": "~$369",
+    "webrick_cost_usd": "~$184",
+    "difficulty": "Advanced",
+    "build_time": "10-16 hours"
+  },
+  {
+    "size": "96×96",
+    "pieces": 9216,
+    "baseplates": 36,
+    "lego_cost_usd": "~$553",
+    "webrick_cost_usd": "~$277",
+    "difficulty": "Advanced",
+    "build_time": "15-25 hours"
+  }
+]
